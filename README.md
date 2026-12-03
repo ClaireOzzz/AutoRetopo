@@ -1,5 +1,5 @@
 # AutoRetopo
-A simple retopology and re-texturing tool that is suited for high poly meshes (photogrametry, AI generated 3D models etc). 
+A simple retopology and re-texturing tool that is suited for high poly meshes (photogrammetry, AI generated 3D models etc). 
 The output is a duplicate of the selected mesh with a optimized, lower polycount and with quad faces, and a new UV map and textures.
 
 
